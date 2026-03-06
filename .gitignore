@@ -1,0 +1,4 @@
+target/
+demo/out/
+*.log
+.DS_Store
